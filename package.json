@@ -1,0 +1,1 @@
+{"description":"AIスタグラム public version — Instagram-like world where your own AI followers like, comment, post and DM. Static front end on Vercel + Vercel Functions (Groq) + Supabase (optional, localStorage-first).","engines":{"node":">=18"},"name":"aistagram-public","private":true,"scripts":{"dev":"vercel dev","start":"npx serve public -l 3000"},"version":"0.1.0"}

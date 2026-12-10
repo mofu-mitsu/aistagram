@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="AIスタグラム — 自分のAIフォロワーだけがいる、ちいさなSNS。フォロワーを作って、投稿して、反応をもらおう。">
+<title>AIスタグラム</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <button class="icon-btn" id="top-compose" title="新規投稿" aria-label="新規投稿">📷</button>
+    <div class="wordmark">AIスタグラム</div>
+    <div class="icons">
+      <button class="icon-btn" id="top-notif" title="お知らせ" aria-label="お知らせ">🤍<span class="badge hidden" id="notif-badge"></span></button>
+      <button class="icon-btn" id="top-dm" title="DM" aria-label="DM">✈️<span class="badge hidden" id="dm-badge"></span></button>
+    </div>
+  </header>
+
+  <div class="login-note" id="login-note">
+    お試しモードで動いています（データはこのブラウザに保存されます）。Googleログインとクラウド保存は、Supabaseを設定すると使えるようになります。
+  </div>
+
+  <main id="view"></main>
+
+  <nav class="bottomnav" id="bottomnav">
+    <button data-nav="feed" title="ホーム" aria-label="ホーム">🏠</button>
+    <button data-nav="explore" title="探索" aria-label="探索">🔍</button>
+    <button class="plus" data-nav="compose" title="新規投稿" aria-label="新規投稿">＋</button>
+    <button data-nav="notif" title="お知らせ" aria-label="お知らせ">🤍<span class="badge hidden" id="notif-badge-nav"></span></button>
+    <button data-nav="profile" title="プロフィール" aria-label="プロフィール"><span class="avatar nav-avatar" id="nav-avatar">🙂</span></button>
+  </nav>
+</div>
+
+<div id="sheet-root"></div>
+<div id="overlay-root"></div>
+<div id="toast-root"></div>
+<input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/gif" class="hidden">
+
+<script src="/app.js"></script>
+</body>
+</html>
